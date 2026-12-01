@@ -1,13 +1,13 @@
 # Exact versions, so a new release can't silently change a calculation or break the nightly run.
 # Dependabot (.github/dependabot.yml) opens a pull request when updates come out; the tests run on
 # it, and it's merged only if they pass. These are the versions GitHub's servers ran on 2026-10-23.
-pandas==3.1.0
-numpy==2.5.4
-yfinance==1.7.0
+pandas==3.1.1
+numpy==2.5.5
+yfinance==1.8.0
 pytest==9.2.0
 matplotlib==3.11.2
 requests==2.34.2
 lightgbm==4.7.0
-anthropic==2.3.0
-pyyaml==6.0.3
+anthropic==2.14.0
+pyyaml==6.0.4
 pymssql==2.4.6
